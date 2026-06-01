@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>✨ 신비로운 타로 카드 ✨</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="stars-bg"></div>
+
+    <div class="container">
+        <header class="header">
+            <div class="moon-deco">🌙</div>
+            <h1>신비로운 타로</h1>
+            <p class="subtitle">카드가 당신의 운명을 속삭입니다</p>
+            <p class="deco-stars">✦ ✧ ✦</p>
+        </header>
+
+        <section class="question-section">
+            <input
+                type="text"
+                id="question-input"
+                placeholder="✨ 마음속 질문을 입력해보세요..."
+                maxlength="80"
+            >
+        </section>
+
+        <section class="controls">
+            <div class="spread-selector">
+                <button class="spread-btn active" data-count="3">🃏 과거 · 현재 · 미래</button>
+                <button class="spread-btn" data-count="1">🔮 한 장 뽑기</button>
+            </div>
+            <button id="draw-btn" class="btn-draw">
+                <span class="btn-icon">🔮</span>
+                <span>카드 뽑기</span>
+            </button>
+        </section>
+
+        <section id="cards-section" class="cards-section hidden">
+            <div id="cards-container" class="cards-container"></div>
+        </section>
+
+        <section id="reading-section" class="reading-section hidden">
+            <h2 class="reading-title">🌟 타로 해석</h2>
+            <div id="readings-container" class="readings-container"></div>
+        </section>
+
+        <div id="reset-section" class="reset-section hidden">
+            <button id="reset-btn" class="btn-reset">🔄 다시 뽑기</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
